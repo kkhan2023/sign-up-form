@@ -6,5 +6,68 @@
     <link rel="stylesheet" href="styles.css" />
     <title>Sign Up Form Project</title>
   </head>
-  <body></body>
+  <body>
+    <section id="landing-page">
+      <div class="sidebar-content">
+        <div class="logo">Web Dev Certified <span>Make your dreams a reality</span></div>
+      </div>
+      <div class="sign-up-content">
+        <div class="sign-up-text">
+          <h1>
+            Register to secure your FREE spot on our online coding bootcamp
+          </h1>
+          <p>
+            Immerse yourself on our web development programme & secure your
+            future in the ever evolving digital landscape.
+          </p>
+        </div>
+        
+        <div class="form-container">
+  <h2>Sign up to get exclusive access!</h2>
+  <form action="/thank-you.html" method="GET" id="sign-up-form">
+
+    <div class="form-row">
+      <div class="form-group">
+        <label for="first_name">First Name</label>
+        <input type="text" id="first_name" placeholder="John" name="first_name" />
+      </div>
+
+      <div class="form-group">
+        <label for="last_name">Last Name</label>
+        <input type="text" id="last_name" placeholder="Smith" name="last_name" />
+      </div>
+    </div>
+
+    <div class="form-row">
+      <div class="form-group">
+        <label for="user_email">Email Address</label>
+        <input type="email" id="user_email" name="email" placeholder="email@email.com" required />
+      </div>
+
+      <div class="form-group">
+        <label for="user_phone">Phone Number</label>
+        <input type="tel" id="user_phone" name="number" placeholder="44+" />
+      </div>
+    </div>
+
+    <div class="form-row">
+      <div class="form-group">
+        <label for="user_password">Password</label>
+        <input type="password" id="user_password" name="user_password" minlength="5" />
+      </div>
+
+      <div class="form-group">
+        <label for="user_password_repeat">Repeat Password</label>
+        <input type="password" id="user_password_repeat" name="user_password_repeat" minlength="5" />
+      </div>
+    </div>
+     <div class="submit-btn"><button type="submit">Create Account</button></div>
+
+  </form>
+</div>
+
+        </div>
+      </div>
+    </section>
+  </body>
 </html>
