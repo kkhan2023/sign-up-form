@@ -4,12 +4,21 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="styles.css" />
+    
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/all.min.css">
+
+
     <title>Sign Up Form Project</title>
   </head>
   <body>
     <section id="landing-page">
       <div class="sidebar-content">
-        <div class="logo">Web Dev Certified <span>Make your dreams a reality</span></div>
+      <div class="logo">
+  <div class="logo-main">
+    <i class="fa-solid fa-code"></i> Web Dev Certified
+  </div>
+  <span>Make your dreams a reality</span>
+</div>
       </div>
       <div class="sign-up-content">
         <div class="sign-up-text">
@@ -23,24 +32,24 @@
         </div>
         
         <div class="form-container">
-  <h2>Sign up to get exclusive access!</h2>
+  <h2>Create Your FREE Account to Get Started Today</h2>
   <form action="/thank-you.html" method="GET" id="sign-up-form">
 
     <div class="form-row">
       <div class="form-group">
-        <label for="first_name">First Name</label>
-        <input type="text" id="first_name" placeholder="John" name="first_name" />
+        <label for="first_name">First Name*</label>
+        <input type="text" id="first_name"  name="first_name" required />
       </div>
 
       <div class="form-group">
-        <label for="last_name">Last Name</label>
-        <input type="text" id="last_name" placeholder="Smith" name="last_name" />
+        <label for="last_name">Last Name*</label>
+        <input type="text" id="last_name"  name="last_name" required />
       </div>
     </div>
 
     <div class="form-row">
       <div class="form-group">
-        <label for="user_email">Email Address</label>
+        <label for="user_email">Email Address*</label>
         <input type="email" id="user_email" name="email" placeholder="email@email.com" required />
       </div>
 
@@ -52,22 +61,32 @@
 
     <div class="form-row">
       <div class="form-group">
-        <label for="user_password">Password</label>
-        <input type="password" id="user_password" name="user_password" minlength="5" />
+        <label for="user_password">Password*</label>
+        <input type="password" id="user_password" name="user_password" minlength="5" required />
       </div>
 
       <div class="form-group">
-        <label for="user_password_repeat">Repeat Password</label>
-        <input type="password" id="user_password_repeat" name="user_password_repeat" minlength="5" />
+        <label for="user_password_repeat">Repeat Password*</label>
+        <input type="password" id="user_password_repeat" name="user_password_repeat" minlength="5" required />
       </div>
     </div>
      <div class="submit-btn"><button type="submit">Create Account</button></div>
 
   </form>
+  
 </div>
-
+<span class="log-in-text">Already have an account? <u class="login-link">Log In</u></span>
         </div>
       </div>
+
+
     </section>
+    <footer class="developer">
+  Made By Kasam Khan - The Odin Project 
+  <a href="https://github.com/kkhan2023" target="_blank" aria-label="GitHub">
+    <i class="fa-brands fa-github"></i>
+  </a>
+</footer>
+
   </body>
 </html>
