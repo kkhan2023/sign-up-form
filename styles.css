@@ -10,7 +10,7 @@
 
 body,
 html {
-  min-height: 100%; /* allow scrolling */
+  min-height: 100%;
   width: 100%;
   font-family: "Mozilla Text", sans-serif;
   background-color: #000;
@@ -213,7 +213,7 @@ input {
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
 }
 
-input:invalid {
+input:required:invalid:not(:placeholder-shown) {
   border-color: red;
 }
 
@@ -232,6 +232,7 @@ button {
   border-radius: 6px;
   background: whitesmoke;
   cursor: pointer;
+  color: #000;
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
 }
 
